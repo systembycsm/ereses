@@ -1,0 +1,35 @@
+{
+    "name": "ereses",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "eslint"
+    },
+    "dependencies": {
+        "@emotion/react": "^11.14.0",
+        "@emotion/styled": "^11.14.1",
+        "@mui/icons-material": "^7.3.5",
+        "chart.js": "^4.5.1",
+        "leaflet": "^1.9.4",
+        "next": "16.0.0",
+        "react": "19.2.0",
+        "react-chartjs-2": "^5.3.1",
+        "react-dom": "19.2.0",
+        "react-leaflet": "^5.0.0-rc.2",
+        "swr": "^2.3.6"
+    },
+    "devDependencies": {
+        "@tailwindcss/postcss": "^4",
+        "@types/leaflet": "^1.9.21",
+        "@types/node": "^20",
+        "@types/react": "^19",
+        "@types/react-dom": "^19",
+        "eslint": "^9",
+        "eslint-config-next": "16.0.0",
+        "tailwindcss": "^4",
+        "typescript": "^5"
+    }
+}
